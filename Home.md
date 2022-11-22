@@ -13,7 +13,7 @@ Welcome to the mp_class wiki!
 可使用Google公司的开源工具包Mediapipe实现，其HandDetection Solution使用两个深度学习的网络，对图像中包含的手掌和手指分别进行识别，在最后的结果中可实现手部21个关键点的检测，再使用drawing_util类可将检测结果绘制在结果图像中。<br>
 ![image](https://user-images.githubusercontent.com/42797292/203322747-1d11055d-8504-4d64-b8e1-0c199becb799.png)<br>
 ## 图像融合<br>
-需要一点简单的运算。
+需要一点简单的运算。<br>
 (1)根据手部关键点的检测，能够计算出增强现实特效的叠加位置，并设定手掌宽度和高度的3倍为叠加区域，这里称为ROI(region of inteseting)<br>
 ![image](https://user-images.githubusercontent.com/42797292/203322909-89409116-ebe2-489d-953c-3207a68f5c09.png)<br>
 (2)将要制叠加的特效图像缩放到与ROI相同的尺寸<br>
